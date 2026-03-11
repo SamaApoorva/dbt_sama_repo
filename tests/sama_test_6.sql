@@ -1,0 +1,1 @@
+{{ sama_dbt.test_sama_not_null (model=ref('dim_host_cleansed'),column_name='host_id')}}

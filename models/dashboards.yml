@@ -1,0 +1,25 @@
+version: 2
+ 
+exposures: 
+  - name: sama_dashboard_report
+    label: sama_dashboard_report
+    type: dashboard
+    url: https://app.snowflake.com/us-east-1/xzc27214/#/dashboard_1-dRitg9Y9z
+    description: "this my new dashboard and I am really happy today"
+    depends_on: 
+      - ref('dim_host_cleansed')
+      - ref('dim_listing_cleansed')
+    owner: 
+      name: sama_capg
+      email: sama@gmail.com
+ 
+  - name: sama_dashboard_report2
+    label: sama_dashboard_report2
+    type: dashboard
+    url: https://www.facebook.com
+    description: "this my new dashboard and I am really happy today"
+    depends_on: 
+      - ref('dim_host_cleansed')
+    owner: 
+      name: sama_capg
+      email: sama@gmail.com
